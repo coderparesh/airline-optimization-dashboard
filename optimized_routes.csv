@@ -1,0 +1,4 @@
+| route          | revenue   | load_factor | co2_efficiency | profit_per_km | recommendation                                |
+| -------------- | --------- | ----------- | -------------- | ------------- | --------------------------------------------- |
+| Mumbai → Delhi | 8,500,000 | 92          | 3.15           | 110           | Great performance! Maintain route.            |
+| Pune → Kolkata | 4,200,000 | 68          | 2.10           | 80            | Improve pricing strategy or upgrade aircraft. |
