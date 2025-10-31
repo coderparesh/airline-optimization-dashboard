@@ -1,0 +1,25 @@
+# Ignore virtual environments
+airenv/
+venv/
+.env/
+
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore large model or data files
+*.pkl
+*.h5
+*.joblib
+*.csv
+*.xlsx
+*.db
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore any DLLs or binaries
+*.dll
+*.exe
